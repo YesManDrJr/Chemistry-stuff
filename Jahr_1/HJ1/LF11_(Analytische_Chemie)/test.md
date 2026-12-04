@@ -1,4 +1,4 @@
-# Auswertung – Magnesium
+# Auswertung von Magnesium
 
 ## Gegeben
 - m(Auswaage) = 0,1609 g

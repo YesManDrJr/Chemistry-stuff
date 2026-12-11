@@ -71,7 +71,11 @@
    
    m = M * c * v / Z
    m = 294,18 g/mol * 0,1mol/L * 5 / 6
-   = 73,545g
-   = 74g
+   = 24,515g
+   = 25g
 
-6. 
+---
+
+#### Info
+
+Dieses dokument ist noch nicht fertig

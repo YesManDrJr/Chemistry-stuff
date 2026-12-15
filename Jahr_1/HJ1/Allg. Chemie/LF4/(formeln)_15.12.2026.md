@@ -1,5 +1,4 @@
 # 15.12.2026
----
 
 # Formeln inklusive Beispielrechnungen
 
@@ -12,7 +11,6 @@ kW = c(H₃O⁺) · c(OH⁻)
 Beispiel:
 
 Gegeben:
-
 - c(H₃O⁺) = 10⁻⁷ mol/L
 - c(OH⁻) = 10⁻⁷ mol/L
 
@@ -221,6 +219,37 @@ m = 0,1 · 2 · 58,44
 
 ---
 
+### 12. Einwaage bei prozentualer Reinheit berechnen
+
+Formel:
+
+m = (V · c · M) / w(X)
+
+Dabei gilt:
+- m = benötigte Einwaage
+- V = Volumen in L
+- c = gewünschte Konzentration in mol/L
+- M = molare Masse in g/mol
+- w(X) = Massenanteil als Dezimalzahl
+
+Beispiel:
+
+Gegeben:
+- V = 2 L
+- c = 0,1 mol/L
+- M(NaCl) = 58,44 g/mol
+- w(NaCl) = 95 % = 0,95
+
+Rechnung:
+
+m = (2 · 0,1 · 58,44) / 0,95
+
+m = 11,688 / 0,95
+
+**Ergebnis: m = 12,30 g**
+
+---
+
 ## Kleine Übersicht zum Lernen
 
 | Gesucht | Formel |
@@ -236,5 +265,8 @@ m = 0,1 · 2 · 58,44
 | Stoffmenge aus Masse | n = m / M |
 | Masse | m = n · M |
 | Masse direkt | m = c · V · M |
+| Einwaage mit Reinheit | m = (V · c · M) / w(X) |
 
-Es gilt für das Ionenprodukt bei 25 °C: kW = 10⁻¹⁴ mol²/L².
+Es gilt für das Ionenprodukt bei 25 °C:
+
+kW = 10⁻¹⁴ mol²/L².

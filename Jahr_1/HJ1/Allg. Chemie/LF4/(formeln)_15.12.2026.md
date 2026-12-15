@@ -9,3 +9,6 @@ c(H3O) = 10^-pH
 pOH  = -lg c(pOH)
 c(OH) = 10^-pOH
 14 = pH + pOH
+
+c = n/V => n = c * V
+n = m/M => m = n * M =  c * v * M
